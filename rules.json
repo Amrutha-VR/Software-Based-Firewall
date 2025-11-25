@@ -1,0 +1,8 @@
+{
+  "blocked_ips": ["8.8.8.8"],
+  "allowed_ips": [],
+  "blocked_ports": [23, 445],
+  "ratelimit_per_ip_per_sec": 20,
+  "conn_timeout": 300
+}
+
